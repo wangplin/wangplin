@@ -7,30 +7,30 @@ I'm **Peilin Wang**, a third-year master's student at the **School of Microelect
 ---
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C953%20hrs%202%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C955%20hrs%2056%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-1%2C150%20hrs%2032%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-1%2C154%20hrs%2057%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-2-blue?style=flat)
 
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                2449 commits        ████████░░░░░░░░░░░░░░░░░   33.70 % 
-🌆 Daytime                2450 commits        ████████░░░░░░░░░░░░░░░░░   33.71 % 
-🌃 Evening                2232 commits        ████████░░░░░░░░░░░░░░░░░   30.71 % 
-🌙 Night                  136 commits         ░░░░░░░░░░░░░░░░░░░░░░░░░   01.87 % 
+🌞 Morning                2470 commits        ████████░░░░░░░░░░░░░░░░░   33.87 % 
+🌆 Daytime                2453 commits        ████████░░░░░░░░░░░░░░░░░   33.63 % 
+🌃 Evening                2234 commits        ████████░░░░░░░░░░░░░░░░░   30.63 % 
+🌙 Night                  136 commits         ░░░░░░░░░░░░░░░░░░░░░░░░░   01.86 % 
 ```
 📅 **I'm Most Productive on Wednesday** 
 
 ```text
-Monday                   1233 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.97 % 
-Tuesday                  1180 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.24 % 
-Wednesday                1253 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.24 % 
-Thursday                 921 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.67 % 
-Friday                   1034 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.23 % 
-Saturday                 688 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.47 % 
-Sunday                   958 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.18 % 
+Monday                   1238 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.98 % 
+Tuesday                  1183 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.22 % 
+Wednesday                1253 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.18 % 
+Thursday                 924 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.67 % 
+Friday                   1038 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.23 % 
+Saturday                 699 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.58 % 
+Sunday                   958 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.14 % 
 ```
 
 
@@ -40,22 +40,22 @@ Sunday                   958 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Go                       16 hrs 32 mins      ██████████░░░░░░░░░░░░░░░   40.52 % 
-Markdown                 12 hrs 10 mins      ███████░░░░░░░░░░░░░░░░░░   29.84 % 
-Other                    10 hrs 57 mins      ███████░░░░░░░░░░░░░░░░░░   26.86 % 
-Python                   56 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.31 % 
-JavaScript               8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.36 % 
+Go                       18 hrs 58 mins      ██████████░░░░░░░░░░░░░░░   39.87 % 
+Markdown                 12 hrs 55 mins      ███████░░░░░░░░░░░░░░░░░░   27.15 % 
+Other                    12 hrs 7 mins       ██████░░░░░░░░░░░░░░░░░░░   25.47 % 
+Bash                     1 hr 27 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.05 % 
+Python                   1 hr 8 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   02.40 % 
 
 🔥 Editors: 
-Codex Vscode             38 hrs 13 mins      ███████████████████████░░   93.67 % 
-Antigravity CLI          1 hr 27 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.56 % 
-VS Code                  34 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.40 % 
-Codex CLI                33 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.36 % 
+Codex Vscode             42 hrs 8 mins       ██████████████████████░░░   88.51 % 
+Antigravity CLI          4 hrs 20 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.11 % 
+VS Code                  34 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.20 % 
+Codex CLI                33 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.18 % 
 Claude Code              0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 💻 Operating System: 
-Linux                    40 hrs 14 mins      █████████████████████████   98.60 % 
-Windows                  34 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.40 % 
+Linux                    47 hrs 2 mins       █████████████████████████   98.80 % 
+Windows                  34 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.20 % 
 ```
 
 **I Mostly Code in C++** 
@@ -71,5 +71,5 @@ Tcl                      1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 28/11/2026 01:36:34 UTC
+ Last Updated on 28/11/2026 23:53:07 UTC
 <!--END_SECTION:waka-->
