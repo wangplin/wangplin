@@ -7,9 +7,9 @@ I'm **Peilin Wang**, a third-year master's student at the **School of Microelect
 ---
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C965%20hrs%2046%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C973%20hrs%2021%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-1%2C172%20hrs%2042%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-1%2C182%20hrs%206%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-1-blue?style=flat)
 
@@ -40,21 +40,21 @@ Sunday                   958 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Go                       25 hrs 31 mins      █████████████░░░░░░░░░░░░   50.20 % 
-Other                    13 hrs 34 mins      ███████░░░░░░░░░░░░░░░░░░   26.70 % 
-Markdown                 4 hrs 3 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.99 % 
-C++                      3 hrs 6 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.11 % 
-Python                   2 hrs 40 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.26 % 
+Other                    24 hrs 24 mins      ████████████░░░░░░░░░░░░░   48.85 % 
+Go                       14 hrs 33 mins      ███████░░░░░░░░░░░░░░░░░░   29.13 % 
+Markdown                 4 hrs 2 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.09 % 
+C++                      3 hrs 7 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.24 % 
+Python                   2 hrs 1 min         █░░░░░░░░░░░░░░░░░░░░░░░░   04.06 % 
 
 🔥 Editors: 
-Codex Vscode             40 hrs 22 mins      ████████████████████░░░░░   79.43 % 
-Antigravity CLI          9 hrs 42 mins       █████░░░░░░░░░░░░░░░░░░░░   19.11 % 
-VS Code                  37 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.22 % 
+Codex Vscode             33 hrs 30 mins      █████████████████░░░░░░░░   67.05 % 
+Antigravity CLI          15 hrs 33 mins      ████████░░░░░░░░░░░░░░░░░   31.12 % 
+VS Code                  47 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.60 % 
 Codex CLI                7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.24 % 
 
 💻 Operating System: 
-Linux                    50 hrs 12 mins      █████████████████████████   98.78 % 
-Windows                  37 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.22 % 
+Linux                    49 hrs 10 mins      █████████████████████████   98.40 % 
+Windows                  47 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.60 % 
 ```
 
 **I Mostly Code in C++** 
@@ -70,5 +70,5 @@ Tcl                      1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 02/12/2026 15:16:28 UTC
+ Last Updated on 03/12/2026 19:50:26 UTC
 <!--END_SECTION:waka-->
